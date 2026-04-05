@@ -44,20 +44,30 @@ This project helps users track income, expenses, and spending patterns.
 ## 📂 Project Structure
 
 src/
+
 ├── components/
+
 │ ├── SummaryCard.jsx
+
 │ ├── Charts.jsx
+
 │ ├── TransactionTable.jsx
+
 │ ├── RoleSwitcher.jsx
+
 │ └── Insights.jsx
+
 │
 ├── data/
+
 │ └── mockData.js
 │
 ├── pages/
+
 │ └── Dashboard.jsx
 │
 ├── App.js
+
 └── index.js
 
 
